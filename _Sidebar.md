@@ -1,23 +1,11 @@
 [[Home]]
 
-__Basics__
+[[Wind Basics]]
 
-[[Apparent wind]]
+[[Simulation]]
 
-[[Wind Speed gradient]]
-
-[[Sail Twist]]
-
-__Simulation__
-
-[[Sail]]
+[[Real world comparison]]
 
 [[Mast rotation]]
 
-[[Traveller]]
-
-__About__
-
-[[Credits]]
-
-[[Todo]]
+[[About]]
