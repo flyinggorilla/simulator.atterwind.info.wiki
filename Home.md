@@ -14,5 +14,8 @@ Quick intro on how to use this simulator:
 1. __adjust boat speed__ in knots that you estimate to fit to wind and heading. The simulated foiling A-Cat will fly at 13+ knots. Because it's a simulator, have also fun sailing practically impossible configurations.
 1. click _share current view_ to __bookmark__ your current view or __share__ it as Web link with others
 
+<br>
+
+---
 
 Next: [[Wind Basics]]

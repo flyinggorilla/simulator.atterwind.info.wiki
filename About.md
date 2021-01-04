@@ -36,6 +36,10 @@
 [forcesonsails]: https://en.wikipedia.org/wiki/Forces_on_sails (wikipedia: forces on sails)
 [polardiagram]: https://en.wikipedia.org/wiki/Polar_diagram_(sailing) (wikipedia: polar diagram)
 
+<br>
 
+---
+
+Next: https://simulator.atterwind.info 
 
 

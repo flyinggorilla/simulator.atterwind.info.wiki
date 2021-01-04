@@ -47,4 +47,8 @@ How to adjust twist?
 [wikipediaapparrent]: https://en.wikipedia.org/wiki/Apparent_wind
 [wikipediagradient]: https://en.wikipedia.org/wiki/Wind_gradient
 
-Next: [How the simulator works][[Simulation]]
+<br>
+
+---
+
+Next: [[Simulation]]
