@@ -1,4 +1,3 @@
-## Apparent Wind
 Apparent wind is the combination of true-wind and fair-wind (headwind) and well explained in [wikipedia's apparent wind article][wikipediaapparrent]. It is the main but not only reason for trimming twist into the sail. On high speed boats, such as foiling catamarans one can sail faster than the true wind-speed by leveraging apparent winds as shown on below left picture, foiling downwind at 23kn boatspeed and 15kn windspeed. This picture shows further, that the sail trim is similar to upwind sail trim as the apparent wind comes from a 94° different direction than the true wind.
 
 [<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/apparentWindDownwindFoiling.jpg" width=50%>](
