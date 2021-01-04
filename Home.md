@@ -1,4 +1,4 @@
-# Apparent Wind Sail-Trim Simulator 
+# Sail-Trim Simulator 
 This simulator trims an [A-Class catamaran](https://www.a-cat.org/) to best fit calculated apparent wind. While this is an idealization, it comes close enough to get a better understanding of sail-trim. Basic sail-twist concepts apply to all other catamarans like [Nacra 15](https://nacrasailing.com/our-boats/daggerboard-boats/nacra-15/) or [Nacra 17](https://nacra17.org/) as well as dinghys such as [Laser](http://www.laserinternational.org/) or [RS Aero](https://en.wikipedia.org/wiki/RS_Aero) too, just ignore lack of jib of the former and mast rotation, traveller on the latter. 
 * learn and understand true-wind vs. __apparent wind__ and it's impact to __sail-twist__ and trim
 * improve __sail-trim__ on the water with better understanding of how much sail-twist, mast-rotation and traveler move is needed in certain situations
