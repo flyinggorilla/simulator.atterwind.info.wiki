@@ -44,3 +44,5 @@ The simulator can be configured with URL query string parameters. You get those 
 |vd|0|0 or 1|view details about trim and simulator calculations|
 |saa|20|experimental: sail angle of attack vs apparent wind|
 |sc|1|0 or 1|experimental: cunningham 1 soft .. 10 hard|
+
+Next: [[About]]
