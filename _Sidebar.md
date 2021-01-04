@@ -1,5 +1,5 @@
 [[Home]]
 
-[[Wind Speed gradient]]
-
 [[Apparent wind]]
+
+[[Wind Speed gradient]]
