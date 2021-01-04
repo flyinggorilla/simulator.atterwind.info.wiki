@@ -56,3 +56,10 @@ Now when there is sail-twist, the additional traveller movement is determined by
 * __Cunningham__ setting modifies the parabolic shape of the simulated sail to move the draft/camber forward. I am not fully happy with the resulting shape but feel free to play with it. It primarily changes the lift-force vector and it will become relevant when calculating sail lift and momentum. Cunningham simulation should potentially flatten the sail too. 
 * __Outhaul__ might be another optional setting to flatten the sail from its default 10% draft.
 * __Angle of attack__ of e.g. 20° is a targeted angle that can be met when bearing away enough from the wind. According to [Lester Gilbert's][onemetre] research 20° is optimum lift, but I am finding that 15° brings the simulator closer to real-world settings. [Thoughts?][discussion]
+
+[dnaf1x]: https://dnaperformancesailing.com/our-boats/f1x-a-class-foiling-catamaran/
+[onemetre]: http://www.onemetre.net/design/Parab/Parab.htm
+[wikipediaapparrent]: https://en.wikipedia.org/wiki/Apparent_wind
+[wikipediagradient]: https://en.wikipedia.org/wiki/Wind_gradient
+[forcesonsails]: https://en.wikipedia.org/wiki/Forces_on_sails (wikipedia: forces on sails)
+[polardiagram]: https://en.wikipedia.org/wiki/Polar_diagram_(sailing) (wikipedia: polar diagram)

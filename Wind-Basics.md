@@ -43,3 +43,6 @@ How to adjust twist?
 |[downwind, light winds, lots of twist][downwindlight]|[upwind, foiling, high-boat speed, little twist][upwindfoiling]|
 |:---:|:---:|
 |[![downwind light](screenshots/downwindLightWind.jpg)][downwindlight]|[![upwind foiling](screenshots/upwindFoiling.jpg)][upwindfoiling]
+
+[wikipediaapparrent]: https://en.wikipedia.org/wiki/Apparent_wind
+[wikipediagradient]: https://en.wikipedia.org/wiki/Wind_gradient

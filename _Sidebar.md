@@ -6,6 +6,4 @@
 
 [[Real world comparison]]
 
-[[Mast rotation]]
-
 [[About]]
