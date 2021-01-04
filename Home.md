@@ -5,7 +5,7 @@ This simulator trims an [A-Class catamaran](https://www.a-cat.org/) to best fit 
 * improve __sail-trim__ on the water with better understanding of how much sail-twist, mast-rotation and traveler move is needed in certain situations
 * __share simulator views__ as URL hyperlinks with others, as baseline to discuss real-world trim improvements
 
-![simulator](screenshots/simulator.jpg "simulator.atterwind.info")
+![simulator](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/simulator.jpg "simulator.atterwind.info")
 
 Quick intro on how to use this simulator:
 1. __adjust true-wind speed__ in knots. it's direction is irrelevant for the simulation.
@@ -24,19 +24,19 @@ Surface friction causes the wind speed to be close to zero at the surface, meani
 
 | [stable][stable] | [neutral][neutral] | [unstable][unstable] |
 |:---:|:---:|:---:|
-| [![Stable wind condition](screenshots/windSheer25ktsStable.jpg)][stable] | [![Neutral wind condition](screenshots/windSheer25ktsNeutral.jpg)][neutral] | [![Unstable wind condition](screenshots/windSheer25ktsUnstable.jpg)][unstable] |
+| [![Stable wind condition](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/windSheer25ktsStable.jpg)][stable] | [![Neutral wind condition](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/windSheer25ktsNeutral.jpg)][neutral] | [![Unstable wind condition](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/windSheer25ktsUnstable.jpg)][unstable] |
 |a=0.27|a=0.1|a=0.06|
 
 ## Apparent Wind
 Apparent wind is the combination of true-wind and fair-wind (headwind) and well explained in [wikipedia's apparent wind article][wikipediaapparrent]. It is the main but not only reason for trimming twist into the sail. On high speed boats, such as foiling catamarans one can sail faster than the true wind-speed by leveraging apparent winds as shown on below left picture, foiling downwind at 23kn boatspeed and 15kn windspeed. This picture shows further, that the sail trim is similar to upwind sail trim as the apparent wind comes from a 94° different direction than the true wind.
 
-[<img src="screenshots/apparentWindDownwindFoiling.jpg" width=50%>](
-https://simulator.atterwind.info/?bh=135&bs=23&ws=15&wh=0.27&ch=6.8&cs=13.9&cl=-3.8&cry=-26.8&crz=-5.4&crx=-11.8&cth=4.1&cts=0.8&ctl=3.0&csh=0 "View in simulator")[<img src="screenshots/apparentWindDownwindFoilingTopview.jpg" width=50%>](
+[<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/apparentWindDownwindFoiling.jpg" width=50%>](
+https://simulator.atterwind.info/?bh=135&bs=23&ws=15&wh=0.27&ch=6.8&cs=13.9&cl=-3.8&cry=-26.8&crz=-5.4&crx=-11.8&cth=4.1&cts=0.8&ctl=3.0&csh=0 "View in simulator")[<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/apparentWindDownwindFoilingTopview.jpg" width=50%>](
 https://simulator.atterwind.info/?bh=135&bs=23&ws=15&wh=0.27&ch=21.5&cs=0.3&cl=5.9&cry=0.0&crz=0.2&crx=-89.4&cth=4.1&cts=0.1&ctl=5.9&csh=0 "View in simulator")
 
 Here is how it looks like on the water (not perfectly trimmed however, but thats why this site exists, to improve): 
 
-[<img src="screenshots/acatFoilingChaseCamVideo.jpg" width=50%>](https://youtu.be/2CJ1vUJ1yvI?t=17)
+[<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/acatFoilingChaseCamVideo.jpg" width=50%>](https://youtu.be/2CJ1vUJ1yvI?t=17)
 
 As the true-wind has different speeds at different heights due to the wind-speed-gradient, while induced headwind is constant across hight (ignoring boat rocking), the resulting apparent wind comes from different directions at varying heights. So in theory, we can now shape the ideally trimmed sail by shaping it exactly in optimal angles to the apparent wind. The main reason for sail-twist.
 
@@ -59,7 +59,7 @@ How to adjust twist?
 
 |[downwind, light winds, lots of twist][downwindlight]|[upwind, foiling, high-boat speed, little twist][upwindfoiling]|
 |:---:|:---:|
-|[![downwind light](screenshots/downwindLightWind.jpg)][downwindlight]|[![upwind foiling](screenshots/upwindFoiling.jpg)][upwindfoiling]
+|[![downwind light](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/downwindLightWind.jpg)][downwindlight]|[![upwind foiling](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/upwindFoiling.jpg)][upwindfoiling]
 
 
 # The Assumptions behind the Simulator
@@ -71,7 +71,7 @@ Sails follow approximately a parabolic shape with it's max depth moved forward f
 * Mast rotation influences the shape. Popular [Fiberfoam tapered A-Class masts](https://www.catsailingnews.com/2015/02/a-class-dna-mast-now-built-by-fiberfoa.html) have a shape of 160×60 mm in the bottom to 130×45 mm in the top.
 * For sure there is more, e.g. the how the sail is cut/made may influence the camber position too. 
 
-[<img src="screenshots/parabolicsailshape.jpg" width=50%>](https://simulator.atterwind.info/?bh=135&bs=22&ws=15&wh=0.27&ch=5.8&cs=0.7&cl=1.2&cry=9.7&crz=15.4&crx=-58.6&cth=0.3&cts=-2.7&ctl=0.1&csh=1)
+[<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/parabolicsailshape.jpg" width=50%>](https://simulator.atterwind.info/?bh=135&bs=22&ws=15&wh=0.27&ch=5.8&cs=0.7&cl=1.2&cry=9.7&crz=15.4&crx=-58.6&cth=0.3&cts=-2.7&ctl=0.1&csh=1)
 
 The simulation calculates the sail-shape in two steps. First it is modeling a flat 2D version of a sail, with dimensions listed below in the table, and evently distributed mesh points. Then the sail shape is calculated based on Lester Gilbert's great summary of calculating a parabolic sail shape design and the surrounding theory, which is provided on [onemetre.net][onemetre]. This parabolic shape is transformed into rotations, which are applied to all the mesh-points or vortices of the sail, turning the 2D sail into a 3D shaped sail. This approach simplifies modeling sail twist, by calculating apparent wind at each level of the sail and adding this rotation change to the rotation already determined for the sail shape. Limiting the max rotation difference between nearby levels of the sail lets, e.g. max 1° rotation difference between sail height of 1000mm vs. 1010mm is a simple approximation to limit stretching of the virtual sail material.
 
@@ -93,7 +93,7 @@ The simulation calculates the sail-shape in two steps. First it is modeling a fl
 
 Note, when boat is foiling, what happens at 13kts+, then the boat lifts by 52cm, thus sail is higher above water what has a slight impact on twist in lower sail area. 
 
-![Apparent wind and sail angles](sailanglesdiagram.jpg)
+![Apparent wind and sail angles](https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/sailanglesdiagram.jpg)
 
 ## Mast rotation
 Mast rotation is visualized as it appears on the [DNA F1x A-Cat][dnaf1x]. The red pointer on the mast foot is the mast-rotation arm, used to limit or force rotation on real boats. The simulator infers mast rotation from the front section of the sail shape, so that the mast virtually follows exactly the calculated parabolic shape. With default settings, mast angle of attack to apparent wind is rounded -5°.
@@ -106,14 +106,14 @@ Mast rotation is visualized as it appears on the [DNA F1x A-Cat][dnaf1x]. The re
 | \|\|\|\| | 70° |  
 | max | 90° | 
 
-[<img src="screenshots/mastrotation.jpg" width=50%>](
+[<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/mastrotation.jpg" width=50%>](
 https://simulator.atterwind.info/?bh=135&bs=23&ws=15&wh=0.27&ch=2.3&cs=1.0&cl=0.2&cry=9.7&crz=15.4&crx=-58.6&cth=-0.7&cts=-0.8&ctl=-0.3&csh=1)
-<img src="mastrotationanglesdnaf1x.jpg" width=50%>
+<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/mastrotationanglesdnaf1x.jpg" width=50%>
 
 ## Traveller
 The traveller is also visualized as it appears on the [DNA F1x A-Cat][dnaf1x]. It's markers are setup in 10cm distance from each, with max 80cm position off centre. Below picture shows the traveller 18cm off-centre.
 
-[<img src="screenshots/traveller.jpg" width=50%>](https://simulator.atterwind.info/?bh=135&bs=20&ws=15&wh=0.27&ch=2.6&cs=-2.1&cl=3.3&cry=46.0&crz=118.9&crx=-111.7&cth=-0.7&cts=-0.8&ctl=-0.3&csh=1)
+[<img src="https://github.com/flyinggorilla/simulator.atterwind.info/blob/master/screenshots/traveller.jpg" width=50%>](https://simulator.atterwind.info/?bh=135&bs=20&ws=15&wh=0.27&ch=2.6&cs=-2.1&cl=3.3&cry=46.0&crz=118.9&crx=-111.7&cth=-0.7&cts=-0.8&ctl=-0.3&csh=1)
 
 The traveller position is calculated through virtually elongating the leech of the sail to the transom. When there is no sail-twist (i.e. heading directly into the wind), the traveler position is exactly aligned to the horizontal sideways sail tack position. 
 Now when there is sail-twist, the additional traveller movement is determined by virtually elongating the leech to the transom. This is a simple linear connection from the tack, the next leechpoint above the tack, and calculating the intersection at the transom leveraging simply the lever principle. 
