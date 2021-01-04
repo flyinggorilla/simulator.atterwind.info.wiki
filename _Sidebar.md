@@ -10,11 +10,11 @@ __Basics__
 
 __Simulation__
 
-* [[Sail]]
+[[Sail]]
 
-* [[Mast rotation]]
+[[Mast rotation]]
 
-* [[Traveller]]
+[[Traveller]]
 
 __About__
 
