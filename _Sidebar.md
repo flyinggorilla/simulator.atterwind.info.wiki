@@ -1,6 +1,6 @@
 [[Home]]
 
-# Basics
+### Basics
 
 [[Apparent wind]]
 
@@ -8,4 +8,16 @@
 
 [[Sail Twist]]
 
-# Assumptions behind the Simulator
+### Simulation
+
+[[Sail]]
+
+[[Mast rotation]]
+
+[[Traveller]]
+
+### About
+
+[[Credits]]
+
+[[Todo]]
