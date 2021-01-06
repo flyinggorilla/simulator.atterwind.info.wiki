@@ -6,4 +6,6 @@
 
 [[Real world comparison]]
 
+[[Usage]]
+
 [[About]]
