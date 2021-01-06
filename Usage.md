@@ -42,8 +42,10 @@ The simulator can be configured with URL query string parameters. You get those 
 |ctl|0.0|m|camera target along|
 |csh|0|0 or 1|1 to sync camera with boat heading rotation|
 |vd|0|0 or 1|view details about trim and simulator calculations|
-|saa|20|experimental: sail angle of attack vs apparent wind|
+|vf|0|0 or 1|experimental: view forces|
+|saa|20|°|experimental: sail angle of attack vs apparent wind|
 |sc|1|0 or 1|experimental: cunningham 1 soft .. 10 hard|
+
 
 <br>
 
